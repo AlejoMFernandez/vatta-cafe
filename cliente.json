@@ -1,0 +1,558 @@
+{
+ "id": "vatta-cafe",
+ "nombre": "Vatta",
+ "pais": "AR",
+ "idioma": "es",
+ "modo": "demo",
+ "whatsapp": "",
+ "instagram": "vattacafe",
+ "prefijoPedido": "VT",
+ "supabase": {
+  "url": "",
+  "anonKey": ""
+ },
+ "marca": {
+  "logo": "img/logo.svg",
+  "logoPanel": "img/logo-crema.svg",
+  "logoClaro": "img/logo-crema.svg",
+  "isotipo": "img/sello.svg",
+  "colores": {
+   "fondo": "#F6F0E7",
+   "superficie": "#FFFCF7",
+   "texto": "#16233F",
+   "primario": "#4C6892",
+   "sobrePrimario": "#FFFCF7",
+   "acento": "#A8623C",
+   "sobreAcento": "#FFFCF7",
+   "borde": "#D5D3CE"
+  },
+  "fuentes": {
+   "titulos": "'DM Serif Display', Georgia, serif",
+   "texto": "'Poppins', system-ui, sans-serif",
+   "googleFonts": "",
+   "css": "css/fuentes.css"
+  },
+  "estilo": {
+   "forma": "redondeada",
+   "sombra": "suave",
+   "borde": "1.5px",
+   "mayusculas": false
+  }
+ },
+ "modulos": {
+  "carta": true,
+  "carrito": true,
+  "reservas": false,
+  "admin": true,
+  "cartaQR": true
+ },
+ "horarios": {
+  "lun": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "mar": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "mie": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "jue": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "vie": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "sab": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "dom": [
+   [
+    "10:00",
+    "18:00"
+   ]
+  ]
+ },
+ "pedidos": {
+  "salidas": [
+   "whatsapp"
+  ],
+  "aviso": "panel",
+  "tipos": [
+   "retiro"
+  ],
+  "minimo": 0,
+  "retiroHoy": {
+   "cadaMin": 15,
+   "prepMin": 10,
+   "asap": true
+  }
+ },
+ "carta": {
+  "categorias": [
+   {
+    "id": "cafe",
+    "nombre": "Café"
+   },
+   {
+    "id": "salado",
+    "nombre": "Salado"
+   },
+   {
+    "id": "dulce",
+    "nombre": "Dulce"
+   },
+   {
+    "id": "frios",
+    "nombre": "Fríos"
+   },
+   {
+    "id": "te",
+    "nombre": "Té"
+   },
+   {
+    "id": "bebidas",
+    "nombre": "Bebidas"
+   },
+   {
+    "id": "combos",
+    "nombre": "Combos"
+   }
+  ],
+  "productos": [
+   {
+    "id": "espresso",
+    "categoria": "cafe",
+    "nombre": "Espresso",
+    "descripcion": "1 shot de café, 4 oz.",
+    "precio": 4400
+   },
+   {
+    "id": "doppio",
+    "categoria": "cafe",
+    "nombre": "Doppio",
+    "descripcion": "2 shots de café, 4 oz.",
+    "precio": 4700
+   },
+   {
+    "id": "americano",
+    "categoria": "cafe",
+    "nombre": "Americano",
+    "descripcion": "2 shots y agua, 8 oz.",
+    "precio": 4800
+   },
+   {
+    "id": "magic",
+    "categoria": "cafe",
+    "nombre": "Magic",
+    "descripcion": "2 shots y leche, apenas cortado, 4 oz.",
+    "precio": 5000
+   },
+   {
+    "id": "macchiato",
+    "categoria": "cafe",
+    "nombre": "Macchiato",
+    "descripcion": "2 shots y espuma de leche, 4 oz.",
+    "precio": 5000
+   },
+   {
+    "id": "flat-white",
+    "categoria": "cafe",
+    "nombre": "Flat white",
+    "descripcion": "2 shots y leche. Cortado en jarrito.",
+    "precio": null,
+    "variantes": [
+     {
+      "id": "chico",
+      "nombre": "Chico",
+      "precio": 5600
+     },
+     {
+      "id": "grande",
+      "nombre": "Grande",
+      "precio": 5900
+     }
+    ]
+   },
+   {
+    "id": "cappuccino",
+    "categoria": "cafe",
+    "nombre": "Cappuccino",
+    "descripcion": "1 shot y leche espumosa.",
+    "precio": null,
+    "foto": "img/c/latte.webp",
+    "variantes": [
+     {
+      "id": "chico",
+      "nombre": "Chico",
+      "precio": 5400
+     },
+     {
+      "id": "grande",
+      "nombre": "Grande",
+      "precio": 5600
+     }
+    ]
+   },
+   {
+    "id": "latte",
+    "categoria": "cafe",
+    "nombre": "Latte",
+    "descripcion": "1 shot y leche. El café con leche.",
+    "precio": null,
+    "variantes": [
+     {
+      "id": "chico",
+      "nombre": "Chico",
+      "precio": 5400
+     },
+     {
+      "id": "grande",
+      "nombre": "Grande",
+      "precio": 5600
+     }
+    ]
+   },
+   {
+    "id": "latte-macchiato",
+    "categoria": "cafe",
+    "nombre": "Latte macchiato",
+    "descripcion": "1 shot y leche. La lágrima.",
+    "precio": null,
+    "variantes": [
+     {
+      "id": "chico",
+      "nombre": "Chico",
+      "precio": 5400
+     },
+     {
+      "id": "grande",
+      "nombre": "Grande",
+      "precio": 5600
+     }
+    ]
+   },
+   {
+    "id": "mocaccino",
+    "categoria": "cafe",
+    "nombre": "Mocaccino",
+    "descripcion": "1 shot, chocolate, leche y marshmallows.",
+    "precio": null,
+    "foto": "img/c/mocaccino.webp",
+    "variantes": [
+     {
+      "id": "chico",
+      "nombre": "Chico",
+      "precio": 5500
+     },
+     {
+      "id": "grande",
+      "nombre": "Grande",
+      "precio": 5900
+     }
+    ]
+   },
+   {
+    "id": "chipa",
+    "categoria": "salado",
+    "nombre": "Chipá",
+    "descripcion": "",
+    "precio": 6800,
+    "foto": "img/c/chipa.webp"
+   },
+   {
+    "id": "chipa-xl",
+    "categoria": "salado",
+    "nombre": "Chipá XL",
+    "descripcion": "",
+    "precio": 7500
+   },
+   {
+    "id": "tostado-chipa",
+    "categoria": "salado",
+    "nombre": "Tostado de chipá",
+    "descripcion": "Con lomito, queso y tomate.",
+    "precio": 12200,
+    "foto": "img/c/tostado.webp"
+   },
+   {
+    "id": "medialuna-jyq",
+    "categoria": "salado",
+    "nombre": "Medialuna con JYQ",
+    "descripcion": "Jamón y queso.",
+    "precio": 4900
+   },
+   {
+    "id": "croissant-relleno",
+    "categoria": "salado",
+    "nombre": "Croissant relleno",
+    "descripcion": "Con lomito, queso y honey mustard.",
+    "precio": 8200
+   },
+   {
+    "id": "avocado",
+    "categoria": "salado",
+    "nombre": "Avocado toast",
+    "descripcion": "Tostón, queso crema, palta y semillas.",
+    "precio": 11700,
+    "foto": "img/c/avocado.webp"
+   },
+   {
+    "id": "avocado-huevo",
+    "categoria": "salado",
+    "nombre": "Avocado con huevo",
+    "descripcion": "Tostón, queso crema, palta y huevo revuelto.",
+    "precio": 12900,
+    "foto": "img/c/avohuevo.webp"
+   },
+   {
+    "id": "tostado-jyq",
+    "categoria": "salado",
+    "nombre": "Tostado de JYQ",
+    "descripcion": "Jamón y queso.",
+    "precio": 7800
+   },
+   {
+    "id": "huevos",
+    "categoria": "salado",
+    "nombre": "Huevos con tostón",
+    "descripcion": "",
+    "precio": 7000
+   },
+   {
+    "id": "avocado-chipa",
+    "categoria": "salado",
+    "nombre": "Avocado de chipá XL",
+    "descripcion": "2 mitades de chipá XL, queso crema, palta y huevo revuelto.",
+    "precio": 17700
+   },
+   {
+    "id": "medialuna",
+    "categoria": "dulce",
+    "nombre": "Medialuna",
+    "descripcion": "",
+    "precio": 2000,
+    "foto": "img/c/medialuna.webp"
+   },
+   {
+    "id": "croissant",
+    "categoria": "dulce",
+    "nombre": "Croissant",
+    "descripcion": "",
+    "precio": 3700,
+    "foto": "img/c/croissant.webp"
+   },
+   {
+    "id": "pan-chocolate",
+    "categoria": "dulce",
+    "nombre": "Pan de chocolate",
+    "descripcion": "",
+    "precio": 3900,
+    "foto": "img/c/pan.webp"
+   },
+   {
+    "id": "roll-canela",
+    "categoria": "dulce",
+    "nombre": "Roll de canela",
+    "descripcion": "",
+    "precio": 5200,
+    "foto": "img/c/canela.webp"
+   },
+   {
+    "id": "roll-manzana",
+    "categoria": "dulce",
+    "nombre": "Roll de manzana",
+    "descripcion": "",
+    "precio": 5200,
+    "foto": "img/c/manzana.webp"
+   },
+   {
+    "id": "budin",
+    "categoria": "dulce",
+    "nombre": "Budín",
+    "descripcion": "",
+    "precio": 6700
+   },
+   {
+    "id": "key-lime",
+    "categoria": "dulce",
+    "nombre": "Key lime pie",
+    "descripcion": "",
+    "precio": 9900,
+    "foto": "img/c/keylime.webp"
+   },
+   {
+    "id": "alfajor",
+    "categoria": "dulce",
+    "nombre": "Alfajores",
+    "descripcion": "Consultá los gustos del día.",
+    "precio": 5100,
+    "foto": "img/c/alfajor.webp"
+   },
+   {
+    "id": "yogurt",
+    "categoria": "dulce",
+    "nombre": "Yogurt",
+    "descripcion": "Con granola y frutas.",
+    "precio": 7500,
+    "foto": "img/c/yogurt.webp"
+   },
+   {
+    "id": "pancakes",
+    "categoria": "dulce",
+    "nombre": "Pancakes",
+    "descripcion": "",
+    "precio": 9000
+   },
+   {
+    "id": "tortas",
+    "categoria": "dulce",
+    "nombre": "Tortas",
+    "descripcion": "Consultá gustos y precios.",
+    "precio": null,
+    "foto": "img/c/tortas.webp"
+   },
+   {
+    "id": "cookies",
+    "categoria": "dulce",
+    "nombre": "Cookies",
+    "descripcion": "Consultá gustos y precios.",
+    "precio": null,
+    "foto": "img/c/cookie.webp"
+   },
+   {
+    "id": "coffee-tonic",
+    "categoria": "frios",
+    "nombre": "Coffee tonic",
+    "descripcion": "",
+    "precio": 5600
+   },
+   {
+    "id": "iced-latte",
+    "categoria": "frios",
+    "nombre": "Iced latte",
+    "descripcion": "1 shot, leche y hielo.",
+    "precio": 5300
+   },
+   {
+    "id": "iced-flat",
+    "categoria": "frios",
+    "nombre": "Iced flat",
+    "descripcion": "",
+    "precio": 6100
+   },
+   {
+    "id": "iced-americano",
+    "categoria": "frios",
+    "nombre": "Iced americano",
+    "descripcion": "2 shots, agua y hielo.",
+    "precio": 4800
+   },
+   {
+    "id": "te-negro",
+    "categoria": "te",
+    "nombre": "Té negro",
+    "descripcion": "",
+    "precio": 5200
+   },
+   {
+    "id": "te-verde",
+    "categoria": "te",
+    "nombre": "Té verde",
+    "descripcion": "",
+    "precio": 5200
+   },
+   {
+    "id": "matcha",
+    "categoria": "te",
+    "nombre": "Matcha latte",
+    "descripcion": "",
+    "precio": 6900,
+    "foto": "img/c/matcha.webp"
+   },
+   {
+    "id": "jugo",
+    "categoria": "bebidas",
+    "nombre": "Jugo exprimido",
+    "descripcion": "",
+    "precio": 6100
+   },
+   {
+    "id": "limonada",
+    "categoria": "bebidas",
+    "nombre": "Limonada",
+    "descripcion": "",
+    "precio": 6100
+   },
+   {
+    "id": "licuado",
+    "categoria": "bebidas",
+    "nombre": "Licuado",
+    "descripcion": "",
+    "precio": 6100
+   },
+   {
+    "id": "agua",
+    "categoria": "bebidas",
+    "nombre": "Agua con o sin gas",
+    "descripcion": "",
+    "precio": 3600
+   },
+   {
+    "id": "gaseosa",
+    "categoria": "bebidas",
+    "nombre": "Gaseosas",
+    "descripcion": "Coca-Cola o Sprite, regular o cero.",
+    "precio": 4400
+   },
+   {
+    "id": "brunch",
+    "categoria": "combos",
+    "nombre": "Brunch para dos",
+    "descripcion": "2 salados, 2 dulces, 2 cafés y 2 bebidas frías, a elección.",
+    "precio": 55800,
+    "foto": "img/c/brunch.webp"
+   },
+   {
+    "id": "almuerzo",
+    "categoria": "combos",
+    "nombre": "Almuerzo con “CiaVatta”",
+    "descripcion": "Sándwich de queso, pollo BBQ, tomates confitados y rúcula. O wrap de pollo y acelga, o tarta. Con bebida y cafecito.",
+    "precio": 15800
+   }
+  ]
+ },
+ "cartaQR": {
+  "estilo": "marca",
+  "textos": {
+   "titulo": "La carta de Vatta"
+  }
+ },
+ "textos": {
+  "tuPedido": "Para llevar",
+  "verPedido": "Ver lo que llevás",
+  "carritoVacio": "Todavía no elegiste nada.",
+  "enviarPedido": "Pedirlo",
+  "seguir": "Seguir mirando",
+  "pedidoListo": "¡Listo, lo preparamos!",
+  "telefono": "Teléfono",
+  "notaItem": "Aclaración (sin tomate, calentito…)"
+ }
+}
